@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    background: #fff;
+    min-height: 100vh;
+}
+
+.progress-block {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.title {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.control-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+input[type="number"] {
+    width: 40px;
+    height: 25px;
+    padding: 5px;
+    align-items: center;
+    border: 1px solid #000;
+    text-align: center;
+    border-radius: 20px;
+    outline: none;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+.switch {
+    position: relative;
+    width: 40px;
+    height: 25px;
+    font-size: 14px;
+    color: #000;
+}
+
+input[type="checkbox"] {
+    opacity: 0;
+}
+
+.toggle {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    background-color: #E0E6F0;
+    transition: 0.3s;
+}
+
+.toggle:before {
+    content: "";
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    right: auto;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+input[type="checkbox"]:checked+.toggle {
+    background-color: #1a73e8;
+}
+
+input[type="checkbox"]:checked+.toggle:before {
+    transform: translateX(15px);
+}
+
+input:disabled {
+    background-color: #f5f5f5;
+    color: #999;
+    cursor: not-allowed;
+}
+
+@media screen and (orientation: portrait) {
+    .progress-block {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+@media screen and (orientation: landscape) {
+    body {
+        justify-content: space-around;
+    }
+
+    .progress-block {
+        width: 80%;
+    }
+}

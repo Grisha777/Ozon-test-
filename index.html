@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css"/>
+    <title>Progress block</title>
+</head>
+<body>
+    <div class="title">Progress</div>
+    <div class="progress-block">
+        <div id="progress"></div>
+        <div class="controls">
+            <div class="control-item">
+                <input type="number" id="valueInput" min="0" max="100" step="1"/>
+                <span>Value</span>
+            </div>
+            <div class="control-item">
+                <label class="switch">
+                    <input type="checkbox" id="animateCheck">
+                    <span class="toggle"></span>
+                </label>
+                <span>Animate</span>
+            </div>
+            <div class="control-item">
+                <label class="switch">
+                    <input type="checkbox" id="hideCheck">
+                    <span class="toggle"></span>
+                </label>
+                <span>Hide</span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
